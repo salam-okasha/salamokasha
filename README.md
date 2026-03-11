@@ -1,0 +1,2 @@
+# salamokasha
+traning
